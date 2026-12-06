@@ -37,7 +37,7 @@ variable "aws_dx_gateway_asn" {
 }
 
 variable "azure_subscription_id" {
-  description = "c9a42761-255e-4fb3-934f-fc4153d99a3b"
+  description = "azure_subscription_id"
   type        = string
 }
 
