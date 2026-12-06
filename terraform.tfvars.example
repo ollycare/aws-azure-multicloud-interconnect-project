@@ -1,0 +1,28 @@
+
+aws_region            = "us-east-1"
+aws_availability_zone = "us-east-1a"
+
+aws_vpc_cidr      = "10.10.0.0/16"
+aws_subnet_cidr   = "10.10.0.0/24"
+aws_instance_type = "t3.micro"
+aws_private_ip    = "10.10.0.160"
+
+aws_dx_gateway_asn = 64512
+
+azure_subscription_id = "REPLACE_WITH_SUBSCRIPTION_ID"
+azure_location        = "eastus"
+azure_resource_group  = "AzureResourceGroup"
+
+azure_vnet_cidr           = "10.20.0.0/16"
+azure_subnet_cidr         = "10.20.0.0/24"
+azure_gateway_subnet_cidr = "10.20.255.0/27"
+
+azure_private_ip  = "10.20.0.4"
+azure_vm_size     = "Standard_B2s"
+azure_gateway_sku = "Standard"
+
+ssh_public_key_path = "~/.ssh/multicloud.pub"
+
+admin_cidr = "203.0.113.10/32"
+
+environment = "lab"
