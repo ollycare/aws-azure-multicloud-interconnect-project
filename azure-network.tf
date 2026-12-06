@@ -35,16 +35,16 @@ resource "azurerm_network_security_group" "multicloud" {
 }
 
 resource "azurerm_network_security_rule" "aws_icmp" {
-  name                        = "Allow-AWS-ICMP"
-  priority                    = 100
-  direction                   = "Inbound"
-  access                      = "Allow"
-  protocol                    = "Icmp"
-  source_port_range           = "*"
-  destination_port_range      = "*"
-  source_address_prefix       = var.aws_vpc_cidr
-  destination_address_prefix  = "*"
-  resource_group_name         = azurerm_resource_group.main.name
+  name                       = "Allow-AWS-ICMP"
+  priority                   = 100
+  direction                  = "Inbound"
+  access                     = "Allow"
+  protocol                   = "Icmp"
+  source_port_range          = "*"
+  destination_port_range     = "*"
+  source_address_prefix      = var.aws_vpc_cidr
+  destination_address_prefix = "*"
+  resource_group_name        = azurerm_resource_group.main.name
 
   network_security_group_name = (
     azurerm_network_security_group.multicloud.name
@@ -52,16 +52,16 @@ resource "azurerm_network_security_rule" "aws_icmp" {
 }
 
 resource "azurerm_network_security_rule" "admin_ssh" {
-  name                        = "Allow-Admin-SSH"
-  priority                    = 110
-  direction                   = "Inbound"
-  access                      = "Allow"
-  protocol                    = "Tcp"
-  source_port_range           = "*"
-  destination_port_range      = "22"
-  source_address_prefix       = var.admin_cidr
-  destination_address_prefix  = "*"
-  resource_group_name         = azurerm_resource_group.main.name
+  name                       = "Allow-Admin-SSH"
+  priority                   = 110
+  direction                  = "Inbound"
+  access                     = "Allow"
+  protocol                   = "Tcp"
+  source_port_range          = "*"
+  destination_port_range     = "22"
+  source_address_prefix      = var.admin_cidr
+  destination_address_prefix = "*"
+  resource_group_name        = azurerm_resource_group.main.name
 
   network_security_group_name = (
     azurerm_network_security_group.multicloud.name
