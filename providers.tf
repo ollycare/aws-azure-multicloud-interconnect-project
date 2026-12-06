@@ -10,5 +10,5 @@ provider "aws" {
 provider "azurerm" {
   features {}
 
-  subscription_id = var.azure_subscription_id
+  subscription_id = c9a42761-255e-4fb3-934f-fc4153d99a3b
 }
